@@ -1,0 +1,1520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Justin Kate | Professional Book Marketing Expert</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-navy: #1e3a5f;
+            --secondary-navy: #2d4a6f;
+            --accent-gold: #c9a961;
+            --light-gold: #e8d5a3;
+            --cream: #faf8f5;
+            --warm-white: #ffffff;
+            --text-dark: #2c3e50;
+            --text-medium: #4a5568;
+            --text-light: #718096;
+            --border-light: #e2e8f0;
+            --shadow-soft: 0 4px 20px rgba(30, 58, 95, 0.08);
+            --shadow-medium: 0 8px 30px rgba(30, 58, 95, 0.12);
+            --shadow-strong: 0 15px 50px rgba(30, 58, 95, 0.15);
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.8;
+            color: var(--text-dark);
+            background-color: var(--cream);
+            overflow-x: hidden;
+        }
+
+        /* Navigation */
+        nav {
+            background: var(--primary-navy);
+            padding: 1.2rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.15);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        nav ul li {
+            margin: 0 1.2rem;
+        }
+
+        nav ul li a {
+            color: rgba(255,255,255,0.9);
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            padding: 0.6rem 1rem;
+            display: block;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        nav ul li a:hover {
+            color: var(--accent-gold);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-navy) 0%, var(--secondary-navy) 100%);
+            color: white;
+            padding: 6rem 2rem;
+            text-align: center;
+            position: relative;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 3.2rem;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+            line-height: 1.3;
+            color: white;
+        }
+
+        .hero-subtitle {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.7;
+            color: rgba(255,255,255,0.9);
+            font-weight: 300;
+        }
+
+        .gold-line {
+            width: 80px;
+            height: 3px;
+            background: var(--accent-gold);
+            margin: 2rem auto;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        /* Section Styles */
+        section {
+            background: var(--warm-white);
+            margin-bottom: 3rem;
+            padding: 3.5rem;
+            border-radius: 8px;
+            box-shadow: var(--shadow-soft);
+            border: 1px solid var(--border-light);
+        }
+
+        section:hover {
+            box-shadow: var(--shadow-medium);
+        }
+
+        h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2.4rem;
+            color: var(--primary-navy);
+            margin-bottom: 2rem;
+            font-weight: 600;
+            position: relative;
+            padding-bottom: 1rem;
+        }
+
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background: var(--accent-gold);
+        }
+
+        h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.7rem;
+            color: var(--primary-navy);
+            margin-top: 2.5rem;
+            margin-bottom: 1.2rem;
+            font-weight: 600;
+        }
+
+        h4 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.2rem;
+            color: var(--text-dark);
+            margin-top: 1.8rem;
+            margin-bottom: 0.8rem;
+            font-weight: 600;
+        }
+
+        p {
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+            color: var(--text-medium);
+            line-height: 1.9;
+        }
+
+        /* About Section with Image */
+        .about-header {
+            display: flex;
+            align-items: flex-start;
+            gap: 3rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .profile-image-container {
+            flex-shrink: 0;
+        }
+
+        .profile-image {
+            width: 280px;
+            height: 350px;
+            background: linear-gradient(135deg, var(--border-light) 0%, #d1d8e0 100%);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 3px solid var(--accent-gold);
+            box-shadow: var(--shadow-medium);
+            overflow: hidden;
+        }
+
+        .profile-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .profile-image-placeholder {
+            text-align: center;
+            color: var(--text-light);
+            padding: 2rem;
+        }
+
+        .profile-image-placeholder span {
+            font-size: 4rem;
+            display: block;
+            margin-bottom: 1rem;
+            opacity: 0.5;
+        }
+
+        .about-intro {
+            flex: 1;
+        }
+
+        .about-intro h2 {
+            margin-top: 0;
+        }
+
+        /* Second Image Section */
+        .featured-image-section {
+            display: flex;
+            align-items: center;
+            gap: 3rem;
+            margin: 3rem 0;
+            padding: 2.5rem;
+            background: var(--cream);
+            border-radius: 8px;
+            border-left: 4px solid var(--accent-gold);
+        }
+
+        .featured-image {
+            width: 300px;
+            height: 220px;
+            background: linear-gradient(135deg, var(--border-light) 0%, #d1d8e0 100%);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            box-shadow: var(--shadow-soft);
+            overflow: hidden;
+        }
+
+        .featured-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .featured-image-placeholder {
+            text-align: center;
+            color: var(--text-light);
+            padding: 1.5rem;
+        }
+
+        .featured-image-placeholder span {
+            font-size: 3rem;
+            display: block;
+            margin-bottom: 0.5rem;
+            opacity: 0.5;
+        }
+
+        .featured-content {
+            flex: 1;
+        }
+
+        .featured-content h3 {
+            margin-top: 0;
+            color: var(--primary-navy);
+        }
+
+        /* Checkmark styles */
+        .check-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 2rem;
+        }
+
+        .check-icon {
+            width: 28px;
+            height: 28px;
+            background: var(--accent-gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            margin-right: 1rem;
+            flex-shrink: 0;
+            margin-top: 0.2rem;
+        }
+
+        .check-content h3 {
+            margin-top: 0;
+            margin-bottom: 0.8rem;
+        }
+
+        /* Book icon items */
+        .book-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background: var(--cream);
+            border-radius: 8px;
+            border-left: 4px solid var(--accent-gold);
+        }
+
+        .book-icon {
+            font-size: 1.8rem;
+            margin-right: 1.2rem;
+            flex-shrink: 0;
+        }
+
+        .book-content h3 {
+            margin-top: 0;
+            margin-bottom: 0.8rem;
+        }
+
+        /* Highlight boxes */
+        .highlight-box {
+            background: linear-gradient(135deg, #fef9e7 0%, #fdf6e3 100%);
+            border-left: 4px solid var(--accent-gold);
+            padding: 1.8rem;
+            margin: 2rem 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .highlight-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        .success-box {
+            background: linear-gradient(135deg, #e8f5e9 0%, #e3f2e6 100%);
+            border-left: 4px solid #4caf50;
+            padding: 1.8rem;
+            margin: 2rem 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .success-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        .info-box {
+            background: linear-gradient(135deg, #e3f2fd 0%, #e8f4fd 100%);
+            border-left: 4px solid #2196f3;
+            padding: 1.8rem;
+            margin: 2rem 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .info-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            background: var(--primary-navy);
+            color: white;
+            padding: 4rem 3.5rem;
+            border-radius: 8px;
+            box-shadow: var(--shadow-strong);
+        }
+
+        .contact-section h2 {
+            color: white;
+            text-align: center;
+        }
+
+        .contact-section h2::after {
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .contact-section h3 {
+            color: white;
+        }
+
+        .contact-section p {
+            color: rgba(255,255,255,0.9);
+        }
+
+        /* Form Styles */
+        .contact-form {
+            max-width: 700px;
+            margin: 3rem auto;
+        }
+
+        .form-group {
+            margin-bottom: 1.8rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.6rem;
+            font-weight: 500;
+            font-size: 0.95rem;
+            color: rgba(255,255,255,0.95);
+            letter-spacing: 0.3px;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 1rem 1.2rem;
+            border: 2px solid rgba(255,255,255,0.2);
+            border-radius: 6px;
+            font-size: 1rem;
+            font-family: 'Montserrat', sans-serif;
+            background: rgba(255,255,255,0.08);
+            color: white;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: rgba(255,255,255,0.5);
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--accent-gold);
+            background: rgba(255,255,255,0.12);
+        }
+
+        .form-group textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        .form-group select {
+            cursor: pointer;
+            appearance: none;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='white' viewBox='0 0 16 16'%3E%3Cpath d='M8 11L3 6h10l-5 5z'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 1rem center;
+        }
+
+        .form-group select option {
+            background: var(--primary-navy);
+            color: white;
+        }
+
+        .submit-button {
+            background: var(--accent-gold);
+            color: var(--primary-navy);
+            padding: 1.2rem 2.5rem;
+            border: none;
+            border-radius: 6px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+            margin-top: 1rem;
+            letter-spacing: 0.5px;
+        }
+
+        .submit-button:hover {
+            background: var(--light-gold);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(201, 169, 97, 0.4);
+        }
+
+        .form-success {
+            background: #4caf50;
+            color: white;
+            padding: 1.2rem;
+            border-radius: 6px;
+            text-align: center;
+            font-weight: 500;
+            margin-top: 1.5rem;
+            display: none;
+        }
+
+        /* Email display */
+        .email-display {
+            text-align: center;
+            margin-top: 2.5rem;
+            padding-top: 2.5rem;
+            border-top: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .email-link {
+            font-size: 1.3rem;
+            color: var(--accent-gold);
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .email-link:hover {
+            color: var(--light-gold);
+        }
+
+        /* Lists */
+        ul, ol {
+            margin-left: 1.8rem;
+            margin-bottom: 1.5rem;
+        }
+
+        li {
+            margin-bottom: 0.8rem;
+            font-size: 1.05rem;
+            color: var(--text-medium);
+            line-height: 1.8;
+        }
+
+        /* Step numbers */
+        .step-container {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 2.5rem;
+        }
+
+        .step-number {
+            background: var(--primary-navy);
+            color: white;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            margin-right: 1.5rem;
+            flex-shrink: 0;
+            font-size: 1.1rem;
+        }
+
+        .step-content {
+            flex: 1;
+        }
+
+        .step-content h3 {
+            margin-top: 0;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary-navy);
+            color: white;
+            text-align: center;
+            padding: 3rem 2rem;
+            margin-top: 3rem;
+        }
+
+        footer p {
+            color: rgba(255,255,255,0.8);
+            margin-bottom: 0.6rem;
+        }
+
+        footer a {
+            color: var(--accent-gold);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        footer a:hover {
+            color: var(--light-gold);
+        }
+
+        .footer-tagline {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.3rem;
+            font-style: italic;
+            color: var(--accent-gold);
+            margin-top: 1rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .about-header {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+
+            .about-header h2::after {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+
+            .featured-image-section {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .profile-image {
+                width: 220px;
+                height: 280px;
+            }
+
+            .featured-image {
+                width: 100%;
+                max-width: 350px;
+                height: 200px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1.05rem;
+            }
+
+            h2 {
+                font-size: 2rem;
+            }
+
+            h3 {
+                font-size: 1.4rem;
+            }
+
+            section {
+                padding: 2.5rem 1.8rem;
+            }
+
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            nav ul li {
+                margin: 0.4rem 0;
+            }
+
+            .container {
+                padding: 2.5rem 1.2rem;
+            }
+
+            .hero {
+                padding: 4rem 1.5rem;
+            }
+
+            .check-item {
+                flex-direction: column;
+            }
+
+            .check-icon {
+                margin-bottom: 0.8rem;
+            }
+
+            .book-item {
+                flex-direction: column;
+            }
+
+            .book-icon {
+                margin-bottom: 0.8rem;
+            }
+        }
+
+        /* Smooth scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Strong emphasis */
+        strong {
+            color: var(--text-dark);
+            font-weight: 600;
+        }
+
+        /* Blockquote for testimonials */
+        blockquote {
+            background: var(--cream);
+            border-left: 4px solid var(--accent-gold);
+            padding: 1.5rem 2rem;
+            margin: 2rem 0;
+            border-radius: 0 8px 8px 0;
+            font-style: italic;
+        }
+
+        blockquote p {
+            margin-bottom: 0;
+            color: var(--text-dark);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#why-trust">Why Trust Me</a></li>
+            <li><a href="#what-you-get">What You Get</a></li>
+            <li><a href="#process">The Process</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero" id="home">
+        <div class="hero-content">
+            <h1>Your Book Deserves To Be A Bestseller</h1>
+            <div class="gold-line"></div>
+            <p class="hero-subtitle">Professional book marketing services that connect your story with readers who will love it. Let me help you transform your book from invisible to irresistible.</p>
+        </div>
+    </div>
+
+    <!-- Main Content Container -->
+    <div class="container">
+
+        <!-- Home Section -->
+        <section id="home-content">
+            <h2>Finally, Someone Who Actually Cares About Your Book</h2>
+            
+            <p>I know exactly what you are going through right now.</p>
+
+            <p>You spent months, maybe even years, writing your book. You poured your heart into every chapter. You rewrote scenes dozens of times until they were perfect. You stayed up late fixing plot holes and developing characters that feel like real people. You invested money in editing, cover design, and formatting because you wanted everything to be just right.</p>
+
+            <p>And then you published it.</p>
+
+            <p>Maybe you felt excited at first. You told your friends and family. You posted on social media. You waited for the sales to start rolling in.</p>
+
+            <p>But then nothing happened.</p>
+
+            <p>Or maybe a few sales trickled in. Your mom bought a copy. A couple of friends left nice reviews. But the flood of readers you imagined? It never came.</p>
+
+            <p>You watch your book's Amazon ranking drop lower and lower. You see other books in your genre, books that honestly are not even as good as yours, climbing the charts while yours sits there invisible. You start to wonder if anyone will ever actually read the story you worked so hard to create.</p>
+
+            <div class="highlight-box">
+                <p><strong>Here is what I need you to know: This is not your fault.</strong></p>
+                <p>You did not do anything wrong. Your book is not bad. You are not a failure as an author. The problem is simple: Nobody knows your book exists.</p>
+            </div>
+
+            <p>Think about it. Right now, this very second, there are thousands of readers out there who would absolutely love your book. They are scrolling through Amazon searching for exactly the kind of story you wrote. They are in Facebook groups asking for recommendations. They are finishing another book and wondering what to read next.</p>
+
+            <p>Your book is exactly what they want. But they cannot find it because it is buried under thousands of other books.</p>
+
+            <p><strong>That is where I come in.</strong></p>
+
+            <p>My name is Justin Kate, and I have dedicated my entire career to solving this exact problem. I help authors like you connect their amazing books with the readers who are desperately searching for them.</p>
+
+            <p>I am not going to lie to you and promise you will become a millionaire overnight. I am not going to tell you that every book becomes a bestseller. What I will tell you is this:</p>
+
+            <div class="success-box">
+                <p><strong>Your book deserves a real chance. And I know exactly how to give it that chance.</strong></p>
+            </div>
+
+            <p>I have helped hundreds of authors take their books from completely invisible to actually selling. I have watched authors go from 2 or 3 sales a month to selling dozens of copies every single day. I have seen books that had zero reviews suddenly get flooded with readers leaving enthusiastic feedback.</p>
+
+            <p>And the best part? These were not special books by famous authors with huge followings. They were books just like yours, written by regular people who just needed someone to help readers discover them.</p>
+
+            <p>I love books. I genuinely, truly love them. And I especially love helping authors succeed because I know how much heart you put into your work. When your book starts selling, when you get that first message from a reader who stayed up all night because they could not put it down, when you see your Amazon ranking climbing instead of falling, that is what makes me excited to work every single day.</p>
+
+            <p>You wrote the book. You did the hard part. Now let me do what I do best: get it in front of the people who are going to love it.</p>
+
+            <p><strong>Your book is too good to stay hidden. Let us change that together.</strong></p>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about">
+            <div class="about-header">
+                <div class="profile-image-container">
+                    <div class="profile-image">
+                        <!-- Replace the placeholder below with your image -->
+                        <!-- <img src="your-photo.jpg" alt="Justin Kate - Book Marketing Expert"> -->
+                        <img src="Delight Money.jpg" alt="Justin Kate - Book Marketing Expert">
+                    </div>
+                </div>
+                <div class="about-intro">
+                    <h2>About Me</h2>
+                    <h3>Hi, I am Justin Kate. I Genuinely Care About Your Success.</h3>
+                    <p>Let me tell you a quick story about why I do what I do.</p>
+                    <p>A few years ago, I met an author named Sarah. She had written this incredible mystery novel. Seriously, it was good. The plot was tight, the characters were compelling, the writing was solid. She had spent three years working on it. Got it professionally edited. Paid for a beautiful cover. Did everything right.</p>
+                    <p>When she published it, she sold 11 copies in the first month. Mostly to family and friends.</p>
+                </div>
+            </div>
+
+            <p>She was devastated. She told me she felt like a failure. She was thinking about giving up on writing completely.</p>
+
+            <p>I read her book, and I was honestly angry. Not at her, but at the situation. Here was this amazing story that deserved to be read by thousands of people, and instead it was just sitting there invisible on Amazon while readers were buying inferior books simply because those books had better marketing.</p>
+
+            <p>So I offered to help her. We put together a marketing campaign. Nothing fancy, just good solid promotion to get her book in front of mystery readers.</p>
+
+            <p>Within two weeks, her book was selling 20 to 30 copies a day. Within a month, she had over 50 reviews. Her Amazon ranking went from the hundreds of thousands to the top 5,000 in the entire Kindle store.</p>
+
+            <blockquote>
+                <p>"Justin, I just got an email from a reader who said my book made her fall in love with reading again. She has not been excited about a book in years, and mine kept her up until 3am. I am literally crying right now. Thank you for believing in my book when I was ready to give up."</p>
+            </blockquote>
+
+            <p><strong>That is why I do this.</strong></p>
+
+            <p>Not because I love marketing, though I am pretty good at it. Not because I like analyzing data and optimizing campaigns, though I do that too. I do this because authors like you deserve to be read. Your stories matter. The time and heart you put into your book deserves to be rewarded.</p>
+
+            <!-- Featured Image Section -->
+            <div class="featured-image-section">
+                <div class="featured-image">
+                    <!-- Replace the placeholder below with your second image -->
+                    <!-- <img src="your-second-photo.jpg" alt="Justin Kate Working"> -->
+                    <img src="Delight Money.jpg" alt="Justin Kate Working">
+                </div>
+                <div class="featured-content">
+                    <h3>Years of Experience, Hundreds of Books</h3>
+                    <p>I have been doing book marketing for years now, and I have worked with just about every kind of book you can imagine. Romance novels that made me laugh and cry. Thrillers that kept me up way past my bedtime trying to figure out who the killer was. Self help books that actually changed how I think about things. Children's books I have read to my own kids. Science fiction that blew my mind. Memoirs that made me see the world differently.</p>
+                    <p>Every single one of those books was special. Every single author cared deeply about their work. And every single one of them just needed someone to help readers discover them.</p>
+                </div>
+            </div>
+
+            <h3>Here is what I have learned after helping hundreds of authors:</h3>
+
+            <p><strong>Most authors are terrible at marketing their own books.</strong> And that is okay! You are a writer, not a marketer. You spent your time learning how to craft compelling stories, not how to navigate Amazon's algorithm or run effective social media campaigns. Expecting you to be great at both is like expecting your dentist to also fix your car. They are completely different skills.</p>
+
+            <p><strong>Most book marketing advice is either outdated or wrong.</strong> The publishing industry changes constantly. What worked two years ago does not work now. A lot of authors waste money on tactics that used to be effective but are not anymore.</p>
+
+            <p><strong>Good books fail all the time, and mediocre books succeed all the time.</strong> Success in publishing is not just about quality. It is about visibility. A decent book with great marketing will outsell an amazing book with no marketing every single time.</p>
+
+            <p><strong>Most authors give up right before they would have succeeded.</strong> I cannot tell you how many authors I have talked to who published their book, did a little marketing that did not work, and then just stopped. Meanwhile, the authors who keep pushing, who invest in professional marketing, who do not give up, those are the ones who build real author careers.</p>
+
+            <h3>Here is what I want you to understand about me:</h3>
+
+            <p><strong>I am not here to take your money and disappear.</strong> I am building a business based on getting authors real results. When your book succeeds, you come back to me for your next book. You tell other authors about me. My success is completely tied to your success, which means I am genuinely invested in making your book sell.</p>
+
+            <p><strong>I am not going to promise you things I cannot deliver.</strong> If someone tells you they can guarantee you will sell 10,000 copies or hit the bestseller list, they are lying. Nobody can guarantee that. What I can promise is that I will work hard to give your book the best possible chance, and that I will be honest with you about what is realistic.</p>
+
+            <p><strong>I actually read books and understand why people buy them.</strong> I am not just some marketing guy who sees books as products. I am a reader myself. I understand the emotional connection people have with books. I get why someone buys a romance novel or a thriller or a self help book. That understanding makes my marketing better because I know how to talk to readers in a way that resonates.</p>
+
+            <p><strong>I keep learning and improving constantly.</strong> The book marketing landscape changes all the time. New platforms emerge, algorithms shift, reader behavior evolves. I spend hours every week studying what is working now, testing new approaches, and making sure my methods are current. You are not getting outdated tactics from me.</p>
+
+            <p><strong>I treat your book like it is my own.</strong> When I take on your book, I dive deep into understanding it. I read it, or at least substantial portions. I think hard about who the perfect reader is. I craft marketing messages that genuinely capture what makes your book special. I do not just plug your book into some generic template. I create custom strategies designed specifically for your book.</p>
+
+            <div class="highlight-box">
+                <p><strong>Your book deserves better than being invisible. And you deserve to feel proud when you tell people you are an author, not embarrassed that nobody is buying your book.</strong></p>
+            </div>
+
+            <p>Let me help you get there.</p>
+        </section>
+
+        <!-- Why Authors Trust Me Section -->
+        <section id="why-trust">
+            <h2>Why Authors Trust Me</h2>
+            <h3>Because I Have Proven Over and Over That I Actually Deliver Results</h3>
+
+            <p>Trust is earned, not demanded. So let me explain exactly why hundreds of authors have chosen to work with me, and why they keep coming back for every new book they publish.</p>
+
+            <div class="check-item">
+                <div class="check-icon">✓</div>
+                <div class="check-content">
+                    <h3>I Actually Care About Your Success</h3>
+                    <p>This is not just a job for me where I clock in, do the minimum, and clock out. When you work with me, I think about your book at night. I wake up thinking about new ways to reach your readers. I get genuinely excited when I see your sales starting to climb.</p>
+                    <p>You know how you can tell when someone actually cares versus when they are just going through the motions? You will feel that difference immediately when we start working together.</p>
+                    <p>I will respond to your emails quickly, usually within a few hours, even on weekends. I will send you updates without you having to ask. I will celebrate your wins with you and problem solve your challenges with you.</p>
+                </div>
+            </div>
+
+            <div class="check-item">
+                <div class="check-icon">✓</div>
+                <div class="check-content">
+                    <h3>I Explain Everything in Plain English</h3>
+                    <p>One thing that drives me crazy about the marketing industry is how people use complicated language to make simple things sound complex. Why? Usually to justify charging more money or to hide the fact that they do not really know what they are doing.</p>
+                    <p>I talk to you like a normal human being.</p>
+                    <p>Instead of saying "We will leverage multi channel synergy to optimize your conversion funnel," I say "We are going to show your book to readers in several different places so more of them actually buy it."</p>
+                    <p>You will never feel stupid or confused working with me. If you do not understand something, that is my fault for not explaining it clearly, not your fault for not knowing marketing terminology.</p>
+                </div>
+            </div>
+
+            <div class="check-item">
+                <div class="check-icon">✓</div>
+                <div class="check-content">
+                    <h3>I Only Recommend What Will Actually Work For Your Book</h3>
+                    <p>Here is a dirty secret about the book marketing industry: a lot of marketers have one or two things they do for every book, regardless of whether it makes sense for that specific book or not.</p>
+                    <p>They run the same promotions, send books to the same email lists, use the same strategies for a romance novel as they do for a business book. Why? Because it is easier for them.</p>
+                    <p>I do not work that way.</p>
+                    <p>A thriller needs different marketing than a romance novel. A new release needs a different approach than a book that has been out for two years. A book with no reviews needs different tactics than a book that already has fifty reviews.</p>
+                    <p>Before I recommend anything, I actually look at your specific situation:</p>
+                    <ul>
+                        <li>What genre is your book really in, not just the broad category, but the specific subgenre?</li>
+                        <li>Who is your ideal reader and where do they hang out online?</li>
+                        <li>What is your current review count and sales history?</li>
+                        <li>What is your budget and timeline?</li>
+                        <li>What have you already tried?</li>
+                        <li>What are your actual goals?</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="check-item">
+                <div class="check-icon">✓</div>
+                <div class="check-content">
+                    <h3>I Am Honest About What Is Realistic</h3>
+                    <p>If someone promises you will definitely hit the bestseller list, they are lying.</p>
+                    <p>If someone guarantees you will sell 10,000 copies, they are lying.</p>
+                    <p>If someone says their marketing will definitely make you rich, they are lying.</p>
+                    <p>The truth is that book marketing involves a lot of variables, and nobody can guarantee specific sales numbers. What we can do is dramatically improve your odds, get your book in front of thousands of potential readers, and give it a real fighting chance.</p>
+                    <p>I will be honest with you about what is realistic for your specific book based on its genre, quality, current reviews, and other factors. I would rather set proper expectations and then hopefully exceed them than make big promises and disappoint you.</p>
+                </div>
+            </div>
+
+            <div class="check-item">
+                <div class="check-icon">✓</div>
+                <div class="check-content">
+                    <h3>I Use Strategies That Actually Work Right Now</h3>
+                    <p>The publishing industry changes fast. Really fast.</p>
+                    <p>Tactics that worked amazingly well three years ago do not work at all anymore. Amazon changes its algorithm. New promotional sites emerge and old ones become less effective. Reader behavior shifts.</p>
+                    <p>A lot of book marketers are still using outdated playbooks from 2018 or 2020, wondering why they are not getting the results they used to.</p>
+                    <p>I am constantly testing new approaches, tracking what is working in different genres, paying attention to industry changes, and adapting my strategies accordingly.</p>
+                    <p>When you work with me, you are getting marketing tactics that are working right now, not strategies that worked years ago but do not anymore.</p>
+                </div>
+            </div>
+
+            <div class="check-item">
+                <div class="check-icon">✓</div>
+                <div class="check-content">
+                    <h3>I Have Real Relationships With The People And Platforms That Matter</h3>
+                    <p>Over the years, I have built genuine relationships with:</p>
+                    <ul>
+                        <li>Book promotion sites that reach hundreds of thousands of readers</li>
+                        <li>Email newsletter owners who love recommending books to their subscribers</li>
+                        <li>Book bloggers and reviewers across multiple genres</li>
+                        <li>Social media influencers in the book community</li>
+                        <li>Other book marketing professionals who I collaborate with</li>
+                    </ul>
+                    <p>These are not just business relationships where we exchange money for services. These are real connections with people who trust me because I have consistently delivered quality books and professional service.</p>
+                </div>
+            </div>
+
+            <div class="check-item">
+                <div class="check-icon">✓</div>
+                <div class="check-content">
+                    <h3>I Keep You Updated Throughout Everything</h3>
+                    <p>One of the biggest complaints I hear from authors about previous marketing experiences is: "I paid for a promotion and then just heard nothing. I had no idea if anything was actually happening."</p>
+                    <p>That will never happen with you.</p>
+                    <p>When we are working together, you will hear from me regularly. I will tell you when things are scheduled, when they go live, what results we are seeing, what is working well, and if anything needs adjusting.</p>
+                    <p>You are never left in the dark wondering if your money just disappeared into a void.</p>
+                </div>
+            </div>
+
+            <div class="check-item">
+                <div class="check-icon">✓</div>
+                <div class="check-content">
+                    <h3>I Actually Read In Your Genre</h3>
+                    <p>I am not just a marketing robot who sees books as identical widgets to promote.</p>
+                    <p>I actually read. A lot. Across multiple genres.</p>
+                    <p>This matters because understanding your genre means I understand your readers. I know what makes a thriller reader click "buy now." I know what romance readers look for in a book description. I know how to position a self help book so it stands out.</p>
+                    <p>When I read your book, or at least enough of it to understand it deeply, I am not just checking boxes. I am experiencing it as a reader would, which helps me figure out exactly how to market it effectively.</p>
+                </div>
+            </div>
+
+            <div class="check-item">
+                <div class="check-icon">✓</div>
+                <div class="check-content">
+                    <h3>I Have Helped Books Go From Invisible To Successful</h3>
+                    <p>The most rewarding part of my job is watching transformation happen.</p>
+                    <p>I have worked with books that were selling maybe 1 or 2 copies a month, basically nothing. After marketing, they are selling 20 to 30 copies a day. That is life changing for an author.</p>
+                    <p>I have helped books go from 3 reviews to over 100 reviews, which completely changes how readers perceive the book.</p>
+                    <p>I have watched books climb from rankings in the 500,000s, basically invisible, to the top 10,000 or even top 1,000, where real money gets made.</p>
+                </div>
+            </div>
+
+            <div class="check-item">
+                <div class="check-icon">✓</div>
+                <div class="check-content">
+                    <h3>I Do Not Use Shady Tactics</h3>
+                    <p>Let me be crystal clear about something: I will never:</p>
+                    <ul>
+                        <li>Buy you fake reviews</li>
+                        <li>Use bots or fake accounts to inflate numbers</li>
+                        <li>Violate Amazon's terms of service in any way</li>
+                        <li>Spam readers with annoying tactics</li>
+                        <li>Promise things I cannot ethically deliver</li>
+                    </ul>
+                    <p>Everything I do is 100% legitimate, ethical, and compliant with all platform rules. I build sustainable success, not temporary spikes followed by crashes.</p>
+                    <p>Your reputation matters. Your author career matters. I protect both.</p>
+                </div>
+            </div>
+
+            <div class="check-item">
+                <div class="check-icon">✓</div>
+                <div class="check-content">
+                    <h3>Authors Keep Coming Back</h3>
+                    <p>Here is maybe the most telling thing: a huge percentage of my business comes from repeat clients.</p>
+                    <p>Authors work with me for one book, see the results, and immediately want me to market their next book. Then their next one. Then they refer their author friends to me.</p>
+                    <p>People do not keep coming back to someone who disappointed them or wasted their money. They come back because they got results and had a good experience working together.</p>
+                    <p>I have authors who have worked with me for five, six, seven books over the years. That does not happen unless someone is consistently delivering value.</p>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <p>Look, I could keep going with reasons why authors trust me, but at some point you just have to make a decision about whether you believe I am the real deal or not.</p>
+                <p>What I would suggest is this: reach out to me. Ask me questions. See how I respond. Judge for yourself whether I seem genuine and knowledgeable and like someone you would want to work with.</p>
+                <p>You will know pretty quickly whether I am different from other people who have wasted your time or money in the past.</p>
+                <p><strong>I think you will discover that working with someone who actually cares about your success feels completely different than working with someone who just wants your money.</strong></p>
+            </div>
+        </section>
+
+        <!-- What You Get Section -->
+        <section id="what-you-get">
+            <h2>What You Get When I Feature Your Book</h2>
+            <h3>Exactly What Happens When We Work Together</h3>
+
+            <p>Okay, let us get specific. When you hire me to market your book, what exactly do you get? What actually happens? What should you expect?</p>
+
+            <p>I am going to break this down in detail because I want you to know exactly what you are investing in. No vague promises, no marketing fluff. Just a clear explanation of what I do and how it helps your book.</p>
+
+            <div class="book-item">
+                <div class="book-icon">📚</div>
+                <div class="book-content">
+                    <h3>Your Book Gets Put In Front Of Thousands Of Readers Who Love Your Genre</h3>
+                    <p>This is the foundation of everything.</p>
+                    <p>Right now, your book is probably getting very little visibility. Maybe a handful of people stumble across it each day. Maybe fewer.</p>
+                    <p>When I market your book, I put it in front of literally thousands of people. But not just any people. Readers who specifically love books like yours.</p>
+                    <p><strong>I have relationships with email newsletters that go out to massive lists of readers.</strong> These are not random people. They are readers who signed up specifically to get book recommendations in certain genres. If you write romance, your book gets sent to romance readers. If you write thrillers, it goes to thriller fans.</p>
+                    <p>These email lists have anywhere from 10,000 subscribers to over 100,000 subscribers. When your book is featured, thousands of people who are actively looking for their next read will see it.</p>
+                </div>
+            </div>
+
+            <div class="book-item">
+                <div class="book-icon">📚</div>
+                <div class="book-content">
+                    <h3>Your Book Gets Presented In The Most Appealing Way Possible</h3>
+                    <p>Getting your book in front of readers is only half the battle. The other half is making sure that when they see it, they actually want to buy it.</p>
+                    <p>This is where presentation matters enormously.</p>
+                    <p>When I feature your book, I do not just slap up your cover and title and hope for the best. I strategically present it in ways designed to make readers think "I need to read this!"</p>
+                    <p>I look at your book from a reader's perspective and craft descriptions that:</p>
+                    <ul>
+                        <li>Hook attention in the first sentence</li>
+                        <li>Highlight the most intriguing aspects of your story</li>
+                        <li>Create emotional connection with what readers will experience</li>
+                        <li>Build curiosity that makes people want to know what happens</li>
+                        <li>Include clear reasons why someone should read your book specifically</li>
+                        <li>End with a compelling call to action</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="book-item">
+                <div class="book-icon">📚</div>
+                <div class="book-content">
+                    <h3>You Get Multiple Promotional Pushes, Not Just One</h3>
+                    <p>A common mistake in book marketing is doing one promotional push and expecting it to magically transform everything.</p>
+                    <p>Real marketing momentum comes from multiple exposures over time.</p>
+                    <p>When we work together, your book typically gets featured across multiple platforms and channels over a period of time. This might include:</p>
+                    <ul>
+                        <li>Getting featured in 3 to 5 different major email newsletters over the course of a week or two</li>
+                        <li>Being promoted on multiple social media platforms</li>
+                        <li>Getting listed on several book promotion websites</li>
+                        <li>Being mentioned in reader communities and groups</li>
+                        <li>Potentially getting featured by book bloggers or influencers</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="book-item">
+                <div class="book-icon">📚</div>
+                <div class="book-content">
+                    <h3>Your Amazon Ranking Improves</h3>
+                    <p>Here is something many authors do not fully understand: Amazon's algorithm is incredibly powerful for book sales.</p>
+                    <p>When your book climbs in ranking, Amazon's own system starts showing it to more people. It appears in "also bought" sections, "recommended for you" sections, and higher in category listings.</p>
+                    <p>This is huge because it means Amazon itself becomes a sales channel for your book, not just the promotions I am running.</p>
+                    <p>The marketing I do is designed to create the initial sales spike that improves your ranking. Then Amazon's algorithm takes over and continues showing your book to more people even after the active promotion ends.</p>
+                </div>
+            </div>
+
+            <div class="book-item">
+                <div class="book-icon">📚</div>
+                <div class="book-content">
+                    <h3>You Will Get More Reviews</h3>
+                    <p>Let us be honest: reviews are incredibly important for book sales.</p>
+                    <p>Readers look at review count and average rating before buying books from unfamiliar authors. Books with 50 or more reviews sell way better than books with 3 reviews, even if the quality is identical.</p>
+                    <p>The problem is that getting reviews is hard. Most readers do not leave them. You might sell 100 copies and get 2 or 3 reviews if you are lucky.</p>
+                    <p>But here is what happens when you get a real promotional push with actual sales:</p>
+                    <ul>
+                        <li><strong>Volume matters.</strong> If you sell 200 copies during and immediately after a promotion instead of your usual 10 copies, you will get way more reviews simply because more people are reading.</li>
+                        <li><strong>Momentum creates engagement.</strong> When readers see that lots of other people are reading and reviewing a book, they are more likely to add their own review.</li>
+                        <li><strong>Better readers leave better reviews.</strong> When your book reaches its true target audience, those readers are more likely to love it and leave enthusiastic reviews.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="book-item">
+                <div class="book-icon">📚</div>
+                <div class="book-content">
+                    <h3>You Build An Email List</h3>
+                    <p>If you are not building an email list of readers, you are making a huge mistake. It is the single most valuable asset you can build as an author.</p>
+                    <p>Why? Because with an email list, you can reach readers directly whenever you have a new book. You are not dependent on Amazon's algorithm or social media platforms or anything else. You have direct access to people who like your work.</p>
+                    <p>Depending on your book and strategy, we might incorporate list building into your marketing. This could mean:</p>
+                    <ul>
+                        <li>Including a link in your book to a free bonus content offer in exchange for email signup</li>
+                        <li>Running promotions that encourage readers to join your list</li>
+                        <li>Setting up reader magnets that attract your target audience</li>
+                        <li>Creating onboarding sequences that turn new readers into fans</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="book-item">
+                <div class="book-icon">📚</div>
+                <div class="book-content">
+                    <h3>You Get Peace Of Mind</h3>
+                    <p>Here is something that is hard to put a price on: the mental relief of knowing your book is being marketed by someone who knows what they are doing.</p>
+                    <p>No more lying awake at night wondering if you are wasting money on ineffective tactics.</p>
+                    <p>No more stressing about how to get more reviews or improve your ranking.</p>
+                    <p>No more feeling like a failure because you cannot figure out how to market your book.</p>
+                    <p>Instead, you get to focus on what you do best, writing, while I handle what I do best, marketing.</p>
+                </div>
+            </div>
+
+            <div class="book-item">
+                <div class="book-icon">📚</div>
+                <div class="book-content">
+                    <h3>You Gain Confidence To Keep Writing</h3>
+                    <p>Finally, here is maybe the most important benefit:</p>
+                    <p>When your book actually succeeds, when you see real sales coming in, when readers leave enthusiastic reviews, when you start getting messages from people who loved your story, it transforms how you feel about being an author.</p>
+                    <p>Suddenly you are not a "failed author" whose book nobody reads. You are a successful author who writes books that people actually buy and enjoy.</p>
+                    <p>That confidence boost changes everything. It makes you excited to write your next book instead of discouraged. It makes you feel proud when people ask what you do instead of embarrassed. It makes the whole author journey feel worth it.</p>
+                </div>
+            </div>
+
+            <div class="highlight-box">
+                <p><strong>The bottom line is this: when you work with me, you are not just buying a service. You are investing in giving your book a real chance to succeed and building a foundation for a sustainable author career.</strong></p>
+                <p>Every dollar you invest in professional marketing can return many times over in both immediate sales and long term benefits like reviews, improved ranking, and audience building.</p>
+            </div>
+        </section>
+
+        <!-- The Process Section -->
+        <section id="process">
+            <h2>The Process</h2>
+            <h3>Exactly How We Will Work Together</h3>
+
+            <p>I believe in total transparency, so I am going to walk you through exactly how working together looks from start to finish. No mysteries, no confusion. Just a clear roadmap so you know what to expect every step of the way.</p>
+
+            <div class="step-container">
+                <div class="step-number">1</div>
+                <div class="step-content">
+                    <h3>You Reach Out And Tell Me About Your Book</h3>
+                    <p>Everything starts with you filling out the contact form at the bottom of this page.</p>
+                    <p>Do not stress about making it perfect or super formal. Just tell me about your book. I want to know:</p>
+                    <ul>
+                        <li>What is your book called and what genre is it?</li>
+                        <li>What is it about? Just a quick summary in your own words.</li>
+                        <li>When did you publish it and how has it been doing so far?</li>
+                        <li>What are you hoping to achieve? More sales? Reviews? Better ranking? All of the above?</li>
+                        <li>Have you tried marketing before? If so, what happened?</li>
+                    </ul>
+                    <p>That is it. We are just starting a conversation.</p>
+                    <p>I will read your message personally. I read and respond to every single one myself. You are not getting some assistant or automated response.</p>
+                    <p>Usually within 24 hours, and often much faster, I will write back to you. I will probably ask a few follow up questions to better understand your situation, and I will give you my initial thoughts.</p>
+                </div>
+            </div>
+
+            <div class="step-container">
+                <div class="step-number">2</div>
+                <div class="step-content">
+                    <h3>I Will Look At Your Book And Give You Honest Feedback</h3>
+                    <p>Once I understand the basics, I will actually look at your book. I will check out your Amazon page, read your description, look at your reviews, see what your ranking is, and get a feel for how you are currently positioned.</p>
+                    <p>I might read the sample or even buy and read more of your book so I really understand what I am working with.</p>
+                    <p>Then I will give you my honest assessment:</p>
+                    <ul>
+                        <li>What I think is working well already</li>
+                        <li>What could be improved</li>
+                        <li>Whether I think professional marketing makes sense for your book right now</li>
+                        <li>What kind of results are realistic for your specific situation</li>
+                        <li>What approach I would recommend</li>
+                    </ul>
+                    <div class="info-box">
+                        <p><strong>Here is something important: Sometimes I will tell you that marketing is not the right move yet.</strong></p>
+                        <p>For example, if your book has major issues with the cover or description that would sabotage any marketing efforts, I will tell you to fix those first. If your book has a lot of negative reviews indicating quality problems, I will be honest that marketing will just lead to more negative reviews.</p>
+                        <p>I would rather be honest and potentially lose a sale than take your money for something that will not work. That is how I build long term trust and relationships.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="step-container">
+                <div class="step-number">3</div>
+                <div class="step-content">
+                    <h3>I Will Create A Custom Marketing Plan For Your Book</h3>
+                    <p>If we decide to move forward, I do not just plug your book into some generic template. I create a specific plan designed for your book.</p>
+                    <p>This plan includes:</p>
+                    <ul>
+                        <li><strong>Exactly what promotional channels I will use.</strong> I will tell you which email newsletters your book will be featured in, which promotion sites, which social media platforms, etc.</li>
+                        <li><strong>The timeline.</strong> When everything will happen. How long the campaign will run. What the key dates are.</li>
+                        <li><strong>The strategy behind it.</strong> Why I am recommending these specific approaches for your book. What I expect each element to achieve.</li>
+                        <li><strong>What it will cost.</strong> Clear, straightforward pricing with no hidden fees or surprises.</li>
+                        <li><strong>What results are realistic.</strong> Based on your genre, current review count, and other factors, what kind of outcomes you can reasonably expect.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="step-container">
+                <div class="step-number">4</div>
+                <div class="step-content">
+                    <h3>We Agree On Terms And Schedule Everything</h3>
+                    <p>Once you are happy with the plan, we make it official.</p>
+                    <p>I will send you payment information. I use standard, secure payment methods.</p>
+                    <p>We will confirm the timeline and lock in dates for when your campaign will run.</p>
+                    <p>I will give you a clear checklist of anything I need from you, usually just access to certain information or confirmation of details.</p>
+                    <p>Then we are off to the races.</p>
+                </div>
+            </div>
+
+            <div class="step-container">
+                <div class="step-number">5</div>
+                <div class="step-content">
+                    <h3>I Handle All The Behind The Scenes Preparation</h3>
+                    <p>Before your campaign goes live, there is a bunch of work that happens behind the scenes. The good news is: I handle all of it.</p>
+                    <p><strong>I will create all the promotional materials:</strong></p>
+                    <ul>
+                        <li>Compelling book descriptions optimized for different platforms</li>
+                        <li>Eye catching graphics and images</li>
+                        <li>Social media posts</li>
+                        <li>Email copy</li>
+                        <li>Whatever else is needed</li>
+                    </ul>
+                    <p><strong>I will coordinate with all the promotional partners:</strong></p>
+                    <ul>
+                        <li>I will schedule your book to be featured in the email newsletters</li>
+                        <li>I will get you listed on promotion sites</li>
+                        <li>I will arrange social media features</li>
+                        <li>I will coordinate timing so everything happens in the right sequence</li>
+                    </ul>
+                    <p>Your involvement in this phase: Minimal. I might need you to approve certain things or provide access to information, but I am doing the heavy lifting. You can focus on writing your next book while I handle the marketing stuff.</p>
+                </div>
+            </div>
+
+            <div class="step-container">
+                <div class="step-number">6</div>
+                <div class="step-content">
+                    <h3>Your Campaign Goes Live</h3>
+                    <p>This is where the magic starts happening.</p>
+                    <p>Your book begins getting featured across multiple platforms. Thousands of readers start seeing it. Sales start coming in.</p>
+                    <p><strong>Here is what you will notice:</strong></p>
+                    <ul>
+                        <li>Your sales will increase. How much depends on various factors, but you should see a clear uptick from your normal baseline.</li>
+                        <li>Your Amazon ranking will improve. You might watch it climb from the 200,000s to the 50,000s or better. It is actually pretty exciting to watch.</li>
+                        <li>Reviews will start coming in. Not immediately since people need time to read, but over the following days and weeks, you will see new reviews appearing.</li>
+                        <li>You might get emails or messages from readers. There is nothing quite like getting that first message from someone who stayed up late reading your book because they could not put it down.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="step-container">
+                <div class="step-number">7</div>
+                <div class="step-content">
+                    <h3>I Monitor Performance And Make Optimizations</h3>
+                    <p>Marketing is not just "set it and forget it." Good marketing involves constant attention and adjustment.</p>
+                    <p>Throughout your campaign, I am actively managing things:</p>
+                    <ul>
+                        <li><strong>Watching the data.</strong> I am tracking which promotional channels are driving the most sales, what times of day perform best, how readers are responding to different messages, and dozens of other data points.</li>
+                        <li><strong>Making improvements.</strong> If I notice that one promotional channel is performing way better than expected, I might extend it or amplify it. If something is underperforming, I will adjust the approach.</li>
+                        <li><strong>Capitalizing on momentum.</strong> If your book starts climbing rapidly in the rankings, there might be opportunities to do additional pushes that capitalize on that momentum. I watch for these chances.</li>
+                        <li><strong>Problem solving.</strong> If any technical issues come up, like a link stops working or an image does not display right, I fix them immediately so your campaign stays on track.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="step-container">
+                <div class="step-number">8</div>
+                <div class="step-content">
+                    <h3>Your Campaign Ends But The Benefits Continue</h3>
+                    <p>After the active promotional period ends, usually 1 to 3 weeks depending on the specific campaign, things do not just stop.</p>
+                    <p><strong>Here is what typically happens:</strong></p>
+                    <ul>
+                        <li><strong>Sales usually stay elevated above your old baseline.</strong> Even though the active promotion ended, your improved ranking means Amazon continues showing your book to more people. Your new reviews provide social proof that drives organic sales.</li>
+                        <li><strong>Reviews keep coming in.</strong> People who bought during the promotion finish reading and leave reviews over the following weeks and months.</li>
+                        <li><strong>Your author platform has grown.</strong> You have more reviews, better ranking, possibly more email subscribers, and generally a stronger foundation for your author career.</li>
+                    </ul>
+                    <p>This is why good marketing is an investment, not an expense. The benefits compound over time.</p>
+                </div>
+            </div>
+
+            <div class="step-container">
+                <div class="step-number">9</div>
+                <div class="step-content">
+                    <h3>I Send You A Detailed Report On Everything</h3>
+                    <p>After your campaign wraps up, I do not just disappear. I put together a comprehensive report for you that covers:</p>
+                    <ul>
+                        <li>How many sales you generated</li>
+                        <li>How your ranking improved</li>
+                        <li>How many reviews you got</li>
+                        <li>Overall return on your investment</li>
+                        <li>Which promotional channels delivered the strongest results</li>
+                        <li>What messaging resonated most with readers</li>
+                        <li>Insights about your target audience</li>
+                        <li>Recommendations for next steps</li>
+                    </ul>
+                    <p>All of this is explained in clear, plain English. You will actually understand what happened and why.</p>
+                </div>
+            </div>
+
+            <div class="step-container">
+                <div class="step-number">10</div>
+                <div class="step-content">
+                    <h3>We Talk About What Is Next</h3>
+                    <p>After I send you the report, we will have a conversation about what makes sense going forward.</p>
+                    <p>Maybe you want to run another campaign in a few months to keep momentum going.</p>
+                    <p>Maybe you are working on your next book and want to plan a launch campaign.</p>
+                    <p>Maybe you just want to stay in touch and reach out when you are ready for more marketing.</p>
+                    <p>Whatever makes sense for you, I am here.</p>
+                    <p>There is never pressure to keep working together. If you got great results and want to continue, fantastic. If you want to take what you learned and try things yourself for a while, that is totally fine too.</p>
+                    <p>My goal is to build long term relationships with authors, not pressure you into something you are not ready for.</p>
+                </div>
+            </div>
+
+            <div class="success-box">
+                <p><strong>That is the entire process from start to finish.</strong></p>
+                <p>Simple, transparent, and designed to make your life easy while delivering real results for your book.</p>
+                <p>You handle the writing. I handle the marketing. Together, we get your book the readership it deserves.</p>
+                <p><strong>Sound good? Ready to get started? Scroll down to the contact section and let us talk about your book.</strong></p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <h2>Contact Me</h2>
+            <h3 style="text-align: center; color: rgba(255,255,255,0.9); font-weight: 400;">Let Us Talk About Your Book</h3>
+
+            <p style="text-align: center; max-width: 700px; margin: 1.5rem auto;">You have read this far. That tells me you are serious about giving your book a real chance to succeed. Reaching out does not commit you to anything. We are just going to have a conversation about your book and how I might be able to help.</p>
+
+            <form class="contact-form" action="https://formspree.io/f/mgoljjeq" method="POST">
+                
+                <div class="form-group">
+                    <label for="name">Your Name *</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Your Email Address *</label>
+                    <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="book-title">Your Book Title *</label>
+                    <input type="text" id="book-title" name="book-title" placeholder="What is your book called?" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="genre">Book Genre *</label>
+                    <select id="genre" name="genre" required>
+                        <option value="">Select your book's genre</option>
+                        <option value="Romance">Romance</option>
+                        <option value="Mystery/Thriller">Mystery / Thriller</option>
+                        <option value="Science Fiction">Science Fiction</option>
+                        <option value="Fantasy">Fantasy</option>
+                        <option value="Literary Fiction">Literary Fiction</option>
+                        <option value="Historical Fiction">Historical Fiction</option>
+                        <option value="Horror">Horror</option>
+                        <option value="Young Adult">Young Adult</option>
+                        <option value="Children's">Children's</option>
+                        <option value="Non-Fiction/Self-Help">Non Fiction / Self Help</option>
+                        <option value="Business">Business</option>
+                        <option value="Biography/Memoir">Biography / Memoir</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="amazon-link">Amazon Link (if published)</label>
+                    <input type="url" id="amazon-link" name="amazon-link" placeholder="https://www.amazon.com/...">
+                </div>
+
+                <div class="form-group">
+                    <label for="current-sales">Current Sales Status *</label>
+                    <select id="current-sales" name="current-sales" required>
+                        <option value="">How is your book doing?</option>
+                        <option value="Not published yet">Not published yet</option>
+                        <option value="0-10 sales per month">0 to 10 sales per month</option>
+                        <option value="11-50 sales per month">11 to 50 sales per month</option>
+                        <option value="51-100 sales per month">51 to 100 sales per month</option>
+                        <option value="100+ sales per month">100+ sales per month</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="review-count">How Many Reviews Do You Have? *</label>
+                    <select id="review-count" name="review-count" required>
+                        <option value="">Select review count</option>
+                        <option value="0 reviews">0 reviews</option>
+                        <option value="1-5 reviews">1 to 5 reviews</option>
+                        <option value="6-15 reviews">6 to 15 reviews</option>
+                        <option value="16-30 reviews">16 to 30 reviews</option>
+                        <option value="31-50 reviews">31 to 50 reviews</option>
+                        <option value="50+ reviews">50+ reviews</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="goals">What Are Your Main Goals? *</label>
+                    <textarea id="goals" name="goals" placeholder="What do you hope to achieve? More sales, more reviews, better ranking, build your author platform, etc." required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="previous-marketing">Previous Marketing Efforts</label>
+                    <textarea id="previous-marketing" name="previous-marketing" placeholder="Have you tried marketing before? What worked? What did not? This helps me understand what to do differently."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="book-description">Quick Book Description *</label>
+                    <textarea id="book-description" name="book-description" placeholder="Tell me about your book in a few sentences. What is it about and what makes it special?" required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="budget">Approximate Budget (Optional)</label>
+                    <select id="budget" name="budget">
+                        <option value="">Select if you have one in mind</option>
+                        <option value="Under $200">Under $200</option>
+                        <option value="$200 - $500">$200 to $500</option>
+                        <option value="$500 - $1000">$500 to $1,000</option>
+                        <option value="$1000 - $2000">$1,000 to $2,000</option>
+                        <option value="$2000+">$2,000+</option>
+                        <option value="Not sure yet">Not sure yet</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="timeline">When Are You Looking To Start?</label>
+                    <select id="timeline" name="timeline">
+                        <option value="">Select timeframe</option>
+                        <option value="Immediately">Immediately</option>
+                        <option value="Within 2-4 weeks">Within 2 to 4 weeks</option>
+                        <option value="1-2 months">1 to 2 months</option>
+                        <option value="3+ months">3+ months</option>
+                        <option value="Just exploring options">Just exploring options</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="additional-info">Anything Else I Should Know?</label>
+                    <textarea id="additional-info" name="additional-info" placeholder="Any questions, concerns, or additional details about your book or situation?"></textarea>
+                </div>
+
+                <button type="submit" class="submit-button">Send My Message</button>
+
+                <div class="form-success" id="successMessage">
+                    Thank you! Your message has been sent successfully. I will respond within 24 hours.
+                </div>
+            </form>
+
+            <div class="email-display">
+                <p style="margin-bottom: 0.5rem;">Or email me directly at:</p>
+                <a href="mailto:justinkatenashlit@gmail.com" class="email-link">justinkatenashlit@gmail.com</a>
+            </div>
+
+            <div style="max-width: 700px; margin: 3rem auto 0; padding: 2rem; background: rgba(255,255,255,0.08); border-radius: 8px; border: 1px solid rgba(255,255,255,0.15);">
+                <h4 style="color: var(--accent-gold); margin-top: 0; text-align: center;">What Happens After You Submit?</h4>
+                <ul style="color: rgba(255,255,255,0.9);">
+                    <li><strong style="color: var(--accent-gold);">Within 24 hours:</strong> I will personally read your message and respond with my initial thoughts.</li>
+                    <li><strong style="color: var(--accent-gold);">I will ask questions:</strong> To make sure I fully understand your book and situation.</li>
+                    <li><strong style="color: var(--accent-gold);">I will give honest feedback:</strong> About whether I think I can help and what approach would work best.</li>
+                    <li><strong style="color: var(--accent-gold);">No pressure:</strong> This is just a conversation to see if we are a good fit.</li>
+                </ul>
+            </div>
+
+            <div style="text-align: center; margin-top: 3rem;">
+                <p style="font-size: 1.1rem;"><strong>Your book deserves to be read. Let us make that happen together.</strong></p>
+                <div class="gold-line" style="margin: 1.5rem auto;"></div>
+                <p style="margin-top: 1.5rem;">Talk soon,</p>
+                <p style="font-family: 'Cormorant Garamond', serif; font-size: 1.6rem; color: var(--accent-gold); margin: 0.5rem 0;">Justin Kate</p>
+                <p style="font-size: 0.95rem; color: rgba(255,255,255,0.7);">Professional Book Marketing Expert</p>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p style="font-size: 1rem;">&copy; 2024 Justin Kate | Professional Book Marketing Expert</p>
+        <div class="gold-line" style="margin: 1rem auto;"></div>
+        <p style="margin-top: 1rem;">Helping Authors Transform Great Books Into Successful Books</p>
+        <p class="footer-tagline">Because Your Story Deserves To Be Read</p>
+        <p style="margin-top: 1.5rem;"><strong>Contact:</strong> <a href="mailto:justinkatenashlit@gmail.com">justinkatenashlit@gmail.com</a></p>
+    </footer>
+
+    <script>
+        // Smooth scroll for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Form submission handling
+        const form = document.querySelector('.contact-form');
+        const successMessage = document.getElementById('successMessage');
+
+        form.addEventListener('submit', function() {
+            const button = document.querySelector('.submit-button');
+            button.textContent = 'Sending...';
+            button.style.opacity = '0.7';
+        });
+    </script>
+
+</body>
+</html>
